@@ -100,15 +100,43 @@ python3 xlsx2md.py data.xlsx --per-sheet --skip-columns "Belső ID" --name "Adat
 
 ## Telepítés
 
+### 1. Python 3.8+ (előfeltétel)
+
+Ellenőrizd először a parancssorból, hogy van-e Python:
+
+```bash
+python3 --version   # macOS / Linux
+python --version    # Windows
+```
+
+Ha a parancs „command not found" / „nem futtatható programként ismert" jellegű hibát ad:
+
+- **macOS**: a legegyszerűbb a [Homebrew](https://brew.sh) használata:
+  ```bash
+  brew install python
+  ```
+  Alternatíva: telepítő a [python.org/downloads](https://www.python.org/downloads/macos/) oldalról.
+
+- **Windows**: töltsd le a telepítőt a [python.org/downloads](https://www.python.org/downloads/windows/) oldalról.
+  **Fontos**: a telepítés első képernyőjén pipáld be a **„Add Python to PATH"** opciót,
+  különben a `.bat` indító nem fogja megtalálni a `python` parancsot.
+
+- **Linux** (Debian/Ubuntu):
+  ```bash
+  sudo apt update && sudo apt install python3 python3-pip
+  ```
+
+Ellenőrizd újra: `python3 --version` (vagy `python --version` Windows-on) — egy `Python 3.x.y` választ kell adjon.
+
+### 2. openpyxl (Python csomag)
+
 Az indítók (`xlsx2md.command` / `xlsx2md.bat`) **automatikusan** telepítik az
-`openpyxl` csomagot, ha hiányzik. Ha kézzel akarod telepíteni:
+`openpyxl`-t, ha hiányzik. Ha kézzel szeretnéd:
 
 ```bash
 pip3 install openpyxl     # macOS / Linux
 pip install openpyxl       # Windows
 ```
-
-Python 3.8+ szükséges.
 
 ---
 
