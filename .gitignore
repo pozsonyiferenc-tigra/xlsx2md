@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated / test output
+*.md.bak
+output/
+out/
+test_output/
+
+# Ne kommitáljunk bemeneti XLSX-eket tesztelésre véletlenül
+test*.xlsx
+sample*.xlsx
